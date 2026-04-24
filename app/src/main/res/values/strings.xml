@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Кредитный калькулятор</string>
+    <string name="text_title">Регистрация</string>
+    <string name="textPr">Введите ваш логин и пароль</string>
+    <string name="textHintLogin">Логин</string>
+    <string name="textHintPass">Пароль</string>
+    <string name="btnTextEnter">ВОЙТИ</string>
+    <string name="btnTextResult">РАССЧИТАТЬ</string>
+    <string name="editTextCount">введите срок кредита</string>
+    <string name="editText_s">Сколько вам нужно</string>
+    <string name="editText_price">ежемесячный платёж</string>
+    <string name="textTitleResult">Кредитный калькулятор</string>
+    <string name="textSumCredit">Сумма кредита</string>
+    <string name="textSrCredit">срок кредита</string>
+
+</resources>
